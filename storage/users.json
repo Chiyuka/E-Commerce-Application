@@ -1,0 +1,29 @@
+{
+    "683622f276ee19.29491561": {
+        "username": "I46EIJ",
+        "email": "i46eij@inf.elte.hu",
+        "password": "$2y$10$De2aY6Frg2tyBon0LjYZmOsLacwwSQyT9yTMSHHiMNJCJ.Oy.hvSu",
+        "admin": true,
+        "purchases": [],
+        "id": "683622f276ee19.29491561"
+    },
+    "683e0ada77afe0.75080958": {
+        "username": "JohnDoe",
+        "email": "johndoe@gmail.com",
+        "password": "$2y$10$x9GEM7XIadh85xCP.ZOg4.14eHQA46W7qnkWeADLXlu9MBRo92ite",
+        "admin": false,
+        "purchases": [
+            {
+                "product": "Hazmat Suit",
+                "quantity": 1,
+                "date": "2025-06-03"
+            },
+            {
+                "product": "Gas Mask",
+                "quantity": 2,
+                "date": "2025-06-03"
+            }
+        ],
+        "id": "683e0ada77afe0.75080958"
+    }
+}
